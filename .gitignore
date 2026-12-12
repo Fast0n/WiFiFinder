@@ -8,3 +8,10 @@
 /build
 /captures
 .externalNativeBuild
+.idea/
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
